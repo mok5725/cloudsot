@@ -18,7 +18,7 @@ cloudsot 정적 사이트를 GitHub에 올리고, Vercel로 인터넷에 공개�
 - Git 저장소: 아직 없음
 
 ## 실행 스텝
-1. [ ] `.gitignore` 준비 + `git init` + 첫 커밋
+1. [x] `.gitignore` 준비 + `git init` + 첫 커밋 (`mok5725` / commit `20feeda`)
 2. [ ] GitHub 원격 저장소 생성 + push
 3. [ ] Vercel 계정 연결 + 프로젝트 Import/배포
 4. [ ] 배포 URL 확인 + 플랜 completed
